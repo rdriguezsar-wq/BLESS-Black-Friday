@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<title>Black Friday | BLESS Boutique</title>
+<style>
+:root{--gold:#d9ad55;--gold-light:#f5d995;--black:#050505}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--black)}
+body{min-height:100svh;color:#fff;font-family:Arial,Helvetica,sans-serif;display:grid;place-items:center;overflow-x:hidden}
+.scene{position:relative;width:min(100%,480px);min-height:100svh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:clamp(34px,7vh,66px) 24px 36px;background:radial-gradient(ellipse at 50% 42%,#211b10 0%,#0b0a08 48%,#020202 100%);isolation:isolate}
+.scene:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.7;background-image:radial-gradient(2px 2px at 12% 19%,#f5d995 50%,transparent 70%),radial-gradient(1px 1px at 83% 17%,#fff1c8 50%,transparent 70%),radial-gradient(2px 2px at 76% 68%,#d9ad55 50%,transparent 70%),radial-gradient(1px 1px at 22% 78%,#f5d995 50%,transparent 70%);animation:sparkle 3s ease-in-out infinite alternate}
+@keyframes sparkle{to{opacity:.25;transform:scale(1.06)}}
+.brand{font:clamp(38px,10vw,48px) Georgia,serif;letter-spacing:.08em;color:var(--gold-light)}
+.brand small{display:block;color:#fff;font:10px Arial,sans-serif;letter-spacing:.48em;margin-top:8px}
+.heart{font:36px Georgia,serif;color:var(--gold);margin-bottom:5px}
+.headline{margin:auto 0;z-index:2}
+.black{font-size:clamp(58px,15vw,78px);font-weight:900;font-style:italic;letter-spacing:-.065em;line-height:.9;color:#fff}
+.friday{font-size:clamp(62px,16vw,86px);font-weight:900;font-style:italic;letter-spacing:-.07em;line-height:1.05;color:var(--gold-light);text-shadow:0 3px 0 #8d621f,0 0 22px #d9ad5555}
+.divider{height:2px;width:72%;margin:20px auto 27px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.offer{font-size:clamp(23px,6vw,30px);line-height:1.2;font-weight:700}
+.offer strong{display:block;color:var(--gold-light);font-size:1.2em;margin-top:7px}
+.balloons{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.balloon{position:absolute;width:74px;height:96px;border-radius:50% 50% 46% 46%;background:radial-gradient(ellipse at 30% 24%,#555 0%,#242424 25%,#050505 72%);border:1px solid #bd913f;box-shadow:inset -10px -9px 17px #000,0 0 20px #d9ad5533;animation:float 4.5s ease-in-out infinite}
+.balloon:after{content:"";position:absolute;bottom:-9px;left:calc(50% - 5px);border-left:5px solid transparent;border-right:5px solid transparent;border-top:10px solid #bd913f}
+.balloon:before{content:"";position:absolute;top:99%;left:50%;height:100px;border-left:1px solid #bd913f;transform:rotate(5deg);transform-origin:top}
+.b1{left:-18px;top:17%;transform:rotate(-10deg)}
+.b2{right:-20px;top:28%;width:62px;height:82px;animation-delay:-2s}
+.b3{right:12px;bottom:17%;width:55px;height:72px;animation-delay:-1s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -17px}}
+.cta{display:block;width:min(100%,360px);padding:19px 14px;border:2px solid var(--gold);border-radius:999px;background:linear-gradient(#242018,#080807);color:#fff;text-decoration:none;font-size:clamp(18px,5vw,22px);font-weight:800;letter-spacing:.045em;box-shadow:0 0 24px #d9ad5555,inset 0 0 15px #d9ad5522;animation:pulse 2.5s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 32px #d9ad55aa,inset 0 0 15px #d9ad5544}}
+.cta:focus-visible{outline:3px solid white;outline-offset:5px}
+.note{font-size:11px;letter-spacing:.12em;color:#d8b86f;margin-top:13px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style>
+</head>
+<body>
+<main class="scene">
+ <div class="balloons" aria-hidden="true"><i class="balloon b1"></i><i class="balloon b2"></i><i class="balloon b3"></i></div>
+ <header><div class="heart">♡</div><div class="brand">BLESS<small>B O U T I Q U E</small></div></header>
+ <section class="headline">
+  <div class="black">BLACK</div><div class="friday">FRIDAY</div>
+  <div class="divider"></div>
+  <div class="offer">¡TODA LA TIENDA CON<strong>DESCUENTOS!</strong></div>
+ </section>
+ <footer style="width:100%">
+  <a class="cta" href="https://walink.co/eu9e2n" target="_blank" rel="noopener noreferrer">KAREN TE ASESORA</a>
+  <div class="note">TOCA AQUÍ Y HABLA CON KAREN POR WHATSAPP</div>
+ </footer>
+</main>
+</body>
+</html>
